@@ -1,0 +1,48 @@
+# Nmap 7.993 scan initiated Wed Dec  2 21:20:54 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.EXE" -Pn -sT -sV -p 3022 --script ssh2-enum-algos,ssh-auth-methods -oN C:\\Users\\andra\\Downloads\\entrega3-varredura-portas\\evidencias\\antes\\03_ssh.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE VERSION
+3022/tcp open  ssh     Paramiko Python sshd 5.1.0 (protocol 2.0)
+| ssh2-enum-algos: 
+|   kex_algorithms: (9)
+|       mlkem768x25519-sha256
+|       curve25519-sha256@libssh.org
+|       ecdh-sha2-nistp256
+|       ecdh-sha2-nistp384
+|       ecdh-sha2-nistp521
+|       diffie-hellman-group16-sha512
+|       diffie-hellman-group-exchange-sha256
+|       diffie-hellman-group14-sha256
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (2)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|   encryption_algorithms: (9)
+|       aes128-ctr
+|       aes192-ctr
+|       aes256-ctr
+|       aes128-cbc
+|       aes192-cbc
+|       aes256-cbc
+|       3des-cbc
+|       aes128-gcm@openssh.com
+|       aes256-gcm@openssh.com
+|   mac_algorithms: (8)
+|       hmac-sha2-256
+|       hmac-sha2-512
+|       hmac-sha2-256-etm@openssh.com
+|       hmac-sha2-512-etm@openssh.com
+|       hmac-sha1
+|       hmac-md5
+|       hmac-sha1-96
+|       hmac-md5-96
+|   compression_algorithms: (1)
+|_      none
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|     password
+|_    publickey
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec  2 21:20:54 2026 -- 1 IP address (1 host up) scanned in 0.45 seconds

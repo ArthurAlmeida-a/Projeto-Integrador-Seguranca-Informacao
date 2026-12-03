@@ -1,0 +1,23 @@
+# Nmap 7.993 scan initiated Wed Dec  2 21:21:09 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.EXE" -Pn -sT -p 8080,8443 --script http-headers -oN C:\\Users\\andra\\Downloads\\entrega3-varredura-portas\\evidencias\\depois\\05_http.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE
+8080/tcp open  http-proxy
+| http-headers: 
+|   Date: Thu, 03 Dec 2026 00:21:09 GMT
+|   Location: https://127.0.0.1:8443/
+|   Content-Type: text/html; charset=utf-8
+|   Content-Length: 117
+|   
+|_  (Request type: GET)
+8443/tcp open  https-alt
+| http-headers: 
+|   Date: Thu, 03 Dec 2026 00:21:09 GMT
+|   Content-Type: text/html; charset=utf-8
+|   Content-Length: 117
+|   Strict-Transport-Security: max-age=31536000
+|   
+|_  (Request type: HEAD)
+
+# Nmap done at Wed Dec  2 21:21:09 2026 -- 1 IP address (1 host up) scanned in 0.25 seconds

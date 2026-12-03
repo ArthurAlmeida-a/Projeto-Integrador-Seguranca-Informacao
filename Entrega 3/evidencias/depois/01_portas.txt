@@ -1,0 +1,10 @@
+# Nmap 7.993 scan initiated Wed Dec  2 21:21:08 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.EXE" -Pn -sT -T4 -p 3010-3099,8080,8443 -oN C:\\Users\\andra\\Downloads\\entrega3-varredura-portas\\evidencias\\depois\\01_portas.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0011s latency).
+Not shown: 89 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+3022/tcp open  csregagent
+8080/tcp open  http-proxy
+8443/tcp open  https-alt
+
+# Nmap done at Wed Dec  2 21:21:08 2026 -- 1 IP address (1 host up) scanned in 0.15 seconds

@@ -1,0 +1,11 @@
+# Nmap 7.993 scan initiated Wed Dec  2 21:20:54 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.EXE" -Pn -sT -sV -p 3021 --script ftp-anon -oN C:\\Users\\andra\\Downloads\\entrega3-varredura-portas\\evidencias\\antes\\04_ftp.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE VERSION
+3021/tcp open  ftp     pyftpdlib 2.2.0
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_-rw-rw-rw-   1 owner    group          33 Dec 03 00:20 leiame.txt [NSE: writeable]
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec  2 21:20:55 2026 -- 1 IP address (1 host up) scanned in 0.40 seconds

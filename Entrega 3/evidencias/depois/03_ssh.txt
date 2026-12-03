@@ -1,0 +1,33 @@
+# Nmap 7.993 scan initiated Wed Dec  2 21:21:08 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.EXE" -Pn -sT -sV -p 3022 --script ssh2-enum-algos,ssh-auth-methods -oN C:\\Users\\andra\\Downloads\\entrega3-varredura-portas\\evidencias\\depois\\03_ssh.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00s latency).
+
+PORT     STATE SERVICE VERSION
+3022/tcp open  ssh     Paramiko Python sshd 5.1.0 (protocol 2.0)
+| ssh-auth-methods: 
+|   Supported authentication methods: 
+|_    publickey
+| ssh2-enum-algos: 
+|   kex_algorithms: (4)
+|       curve25519-sha256@libssh.org
+|       ecdh-sha2-nistp256
+|       diffie-hellman-group16-sha512
+|       kex-strict-s-v00@openssh.com
+|   server_host_key_algorithms: (2)
+|       rsa-sha2-512
+|       rsa-sha2-256
+|   encryption_algorithms: (4)
+|       aes256-gcm@openssh.com
+|       aes128-gcm@openssh.com
+|       aes256-ctr
+|       aes128-ctr
+|   mac_algorithms: (4)
+|       hmac-sha2-256-etm@openssh.com
+|       hmac-sha2-512-etm@openssh.com
+|       hmac-sha2-256
+|       hmac-sha2-512
+|   compression_algorithms: (1)
+|_      none
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec  2 21:21:09 2026 -- 1 IP address (1 host up) scanned in 0.37 seconds
