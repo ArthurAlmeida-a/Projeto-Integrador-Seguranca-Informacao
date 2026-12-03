@@ -1,0 +1,22 @@
+
+=== ANTES (app_vulneravel.py) ===
+  Login legítimo: HTTP 200
+  Senha errada:   HTTP 401
+  Achado 1 - SQL Injection ("admin' --"): HTTP 200
+  Achado 2 - senha armazenada: fc888d80a68a5b3b41ba696b07e25993...
+  Achado 3 - segredo fixo no código? SIM
+  Achado 4 - debug=True no código? SIM
+
+=== DEPOIS (app_corrigido.py) ===
+  Login legítimo: HTTP 200
+  Senha errada:   HTTP 401
+  Achado 1 - SQL Injection ("admin' --"): HTTP 401
+  Achado 2 - senha armazenada: scrypt:32768:8:1$vElUeZwDYduaB42j$1fb5994032b...
+  Achado 3 - segredo fixo no código? NÃO
+  Achado 4 - debug=True no código? NÃO
+
+=== RESUMO DO RETESTE (esperado: ANTES=falha, DEPOIS=ok) ===
+  SQL Injection bloqueada      antes=VULNERÁVEL  depois=ok
+  Hash forte (scrypt)          antes=VULNERÁVEL  depois=ok
+  Segredo fora do código       antes=VULNERÁVEL  depois=ok
+  Debug desativado             antes=VULNERÁVEL  depois=ok
